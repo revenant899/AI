@@ -1,0 +1,65 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+env/
+venv/
+.venv/
+.python-version
+.python_env/
+
+# Unit test / coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Pyre
+.pyre/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+
+# Virtualenv
+.venv/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs and local files
+*.log
+*.pot
+*.mo
+*.sqlite3
+*.db
+*.sqlite
+*.env
+.env.*
+
+# System files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
